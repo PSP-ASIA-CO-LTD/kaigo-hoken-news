@@ -1,7 +1,7 @@
 ---
 title: "The money, the workforce, and what 2027 and 2040 look like"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-11T07:00:00+07:00
+lastmod: 2026-11-29T07:00:00+07:00
 tags: ["japan", "long-term-care", "budget", "workforce"]
 summary: "What Japan spends on long-term care, the fiscal 2026 wage package, the path to the 2027 fee revision, and the 2040 population squeeze."
 series: "Japan LTC Basics"
@@ -10,7 +10,7 @@ categories: ["Budget & Policy"]
 countries: ["Japan"]
 ---
 
-*Last updated: 11 Nov 2026*
+*Last updated: 29 Nov 2026*
 
 The care system is already one of the largest public programmes in Japan, and the official view is that it gets harder from here: more people over 85, fewer workers, and a fee schedule that cannot rise as fast as wages in other industries.
 
@@ -70,6 +70,8 @@ Home-visit care's base fee is a known sore point going into 2027. Industry cover
 
 > **Update, 11 Nov 2026:** On 9 November 2026 the 138th {{< ja "社会保障審議会介護保険部会" "shakai hoshō shingikai kaigo hoken bukai" "Social Security Council, LTC Insurance Committee" >}} was shown criteria for specified areas ({{< ja "特定地域" "tokutei chiiki" "specified areas" >}}). (1) Areas covered by the special-area add-on or by remote-island-equivalent services, whether the designation covers the whole municipality or part of it. (2) Otherwise, a whole municipality where people aged 75 or over number fewer than 5 per km², or fewer than 1,000 and falling, or part of a municipality (a former municipality, a ward or a local autonomous district) under 5 per km². (3) Otherwise, areas where services on the designated-provider basis can no longer be maintained, for example where there is no office of a service type, or a sole office is planning to close.[^31] MHLW's reference count is 356 municipalities (20.5%) that meet the criteria on a whole-municipality basis: 299 wholly in special-add-on areas, 40 newly on the density test and 17 newly on the population test.[^32] Prefectures list the qualifying municipalities, municipalities decide whether they want designation, and the prefecture designates by rule, reports to the national government and publishes the designation. Designation may happen part-way through the 10th plan period and is reviewed when the plan is revised.[^33] The specified-area home-service project ({{< ja "特定地域居宅サービス等事業" "tokutei chiiki kyotaku sābisu-tō jigyō" "specified-area home-service project" >}}) starts in April 2027.[^34] Its funding cap would be set separately from other community support projects ({{< ja "地域支援事業" "chiiki shien jigyō" "community support projects" >}}). The cap might take account of benefit spending before the project is introduced, extra costs in remote areas, and change in the older population. The method is still under consideration, with individual consultation for special cases such as remote islands.[^35]
 
+> **Update, 29 Nov 2026:** Papers for the 277th Long-Term Care Benefit Costs Subcommittee (26 November 2026) propose a new fee band for home help ({{< ja "訪問介護" "hōmon kaigo" "home-visit care" >}}) delivered to residents of the same or nearby buildings. The current {{< ja "同一建物減算" "dōitsu tatemono gensan" "same-building reduction" >}} would be abolished, and the unit price would taper as an office's monthly visit count (its size) rises, taking shorter travel times into account. Small offices would be protected. Where related offices in one corporate group together pass a set number of visits, that would be considered too, to stop "enclosure" of residents. For buildings beyond the same or adjacent site, the 20-resident threshold would be lowered, and all users on the same or adjacent site would fall into the new band. The tapered difference would sit outside the benefit cap, as the reduction does now. A new add-on is also floated for offices that take users with heavier care needs.[^36] Separately, MHLW told municipalities on 26 November that for fiscal 2027–2029 premiums from people aged 40–64 will cover 27% of benefit costs, and premiums from people 65 and over 23%.[^37] These fee items are proposals, not decisions.
+
 ## People: the constraint that drives the software agenda
 
 MHLW summed the care-worker numbers that prefectures built from the 9th municipal plans:[^6]
@@ -104,6 +106,7 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 
 ## Changelog
 
+- 29 Nov 2026: 277th-meeting proposal to replace the home-help same-building reduction with volume-tapered rates; Vol.1553 premium shares (27% / 23%) for fiscal 2027–2029
 - 11 Nov 2026: specified-area criteria, designation process and project-fund cap approach from the 138th Long-Term Care Insurance Subcommittee.
 - 8 Nov 2026: Added an update note on the 274th meeting proposals on specified-area services, the bundled home-help fee, safety, BCP and harassment.
 - 5 Nov 2026: Added an update note on the 272nd meeting specified-facility, registered-facility care support and regional-classification proposals, and the 273rd meeting facility dialysis and home-return proposals.
@@ -186,3 +189,7 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 [^34]: Ministry of Health, Labour and Welfare. Material 2, 特定地域居宅サービス等事業について (specified-area home-service project), 138th meeting, 9 November 2026, p.22. https://www.mhlw.go.jp/content/12300000/001766403.pdf
 
 [^35]: Ministry of Health, Labour and Welfare. Material 2 (as above), p.21. https://www.mhlw.go.jp/content/12300000/001766403.pdf
+
+[^36]: Ministry of Health, Labour and Welfare. Material 3, 住まいの形態に合わせたサービス提供に係る報酬の在り方（訪問介護） (fees matched to housing type: home help), Social Security Council Long-Term Care Benefit Costs Subcommittee (277th meeting), 26 November 2026, PDF p.28. https://www.mhlw.go.jp/content/12300000/001773040.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77543.html
+
+[^37]: Ministry of Health, Labour and Welfare, Long-Term Care Insurance Planning Division. Care Insurance Latest Information Vol.1553, 第10期計画期間に向けた第１号保険料に関する検討について (on Type 1 premiums for the 10th plan period), administrative notice, 26 November 2026, PDF p.3. https://www.mhlw.go.jp/content/001772546.pdf

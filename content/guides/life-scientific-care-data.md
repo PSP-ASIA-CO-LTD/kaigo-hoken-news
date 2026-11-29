@@ -1,7 +1,7 @@
 ---
 title: "LIFE, Japan's scientific-care data system: a guide for software vendors"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-20T07:00:00+07:00
+lastmod: 2026-11-29T07:00:00+07:00
 tags: ["japan", "long-term-care", "LIFE", "software", "guide"]
 summary: "What LIFE is, who runs it since May 2026, which add-ons depend on it, and what a care-software vendor has to build to support it."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 1
 countries: ["Japan"]
 ---
 
-*Last updated: 20 Nov 2026*
+*Last updated: 29 Nov 2026*
 
 LIFE ({{< ja "科学的介護情報システム" "kagakuteki kaigo jōhō shisutemu" "scientific care information system" >}}, Long-term care Information system For Evidence) is the national database that care offices submit structured assessment data to in order to earn certain fee add-ons. It started in 2021. It merged two earlier collections: VISIT (rehabilitation data, run from 2017) and CHASE (health status and events, run from 2020).[^1] This guide covers the parts that matter to a software vendor: who operates LIFE now, which add-ons depend on it, and what the vendor-side interface looks like.
 
@@ -56,6 +56,8 @@ The same paper lists the "way forward" for LIFE as an open question for the subc
 
 > **Update, 20 Nov 2026:** At the 276th meeting MHLW proposed, for FY2027, abolishing the oral-and-nutrition screening add-on ({{< ja "口腔・栄養スクリーニング加算" "kōkū, eiyō sukurīningu kasan" "oral and nutrition screening add-on" >}}) and scoring that screening inside the scientific-care system add-on. When the screen says a professional should step in, the office would share the result with that professional and the care manager. The screening items would be reviewed for use on the floor.[^10] A second proposal would rebuild the rehabilitation-management plan-information add-on (I), note 7 on physical therapy, note 7 on occupational therapy, note 6 on speech-language-hearing therapy, rehabilitation-management add-on (c) and individual-function training add-on (III) into one reward for rehabilitation, nutrition and oral care carried out together. The reward would require the shared information to be used in the individual plan, not only exchanged.[^11] These are proposals, not decisions.
 
+> **Update, 29 Nov 2026:** Papers for the 277th {{< ja "介護給付費分科会" "kaigo kyūfuhi bunkakai" "Long-Term Care Benefit Costs Subcommittee" >}} (26 November 2026) propose a two-tier structure for FY2027. The {{< ja "科学的介護推進体制加算" "kagakuteki kaigo suishin taisei kasan" "scientific-care system add-on" >}} becomes tier 1, and an office must bill it before billing any other LIFE-linked add-on (tier 2). Submitted items would be revised in line with the working group's summary. Home-visit, day and care-management services that are not yet in LIFE would stay out, with wider coverage kept under review. To cut paperwork, direct entry on the LIFE screen would end after a set period, assumed to be three years, and data would in principle go in from care software by CSV or similar. Tier-2 add-ons would be assessed and filed in the same month as tier 1. Geriatric health facilities would get new credit, inside the scientific-care add-on, for using LIFE data quickly when they draw up the care plan at admission.[^12] Today an office can type into the LIFE screen or import a CSV from care software, and an API route from care software is under study.[^13] These are proposals, not decisions.
+
 ## What a vendor has to build
 
 **The CSV interface.** LIFE accepts CSV files that care software exports, so staff do not have to retype the care record. MHLW published version 3.10 of the external interface item list ({{< ja "外部インターフェース項目一覧" "gaibu intāfēsu kōmoku ichiran" "external interface item list" >}}) and of the CSV linkage specification in June 2025.[^6] When Kokuho Chūōkai took over, MHLW updated the version 3.10 CSV specification on 11 May 2026. Most changes were operational:[^7]
@@ -83,6 +85,7 @@ Tako-San's view: the May 2026 handover matters more to vendors than the CSV chan
 
 ## Changelog
 
+- 29 Nov 2026: added 277th-meeting proposals: two-tier LIFE add-ons, end of direct LIFE screen entry after about three years (software CSV as the rule), no new LIFE coverage for home-visit and day services, same-month filing
 - 20 Nov 2026: added 276th-meeting proposals to fold oral and nutrition screening into the scientific-care add-on, and to replace several rehab add-ons with one reward that uses the shared notes in the individual plan.
 - 9 Oct 2026: added a link to the new guide on the Kaigo WEB Service API
 - 9 Oct 2026: first published
@@ -112,3 +115,7 @@ Tako-San's view: the May 2026 handover matters more to vendors than the CSV chan
 [^10]: Ministry of Health, Labour and Welfare. Material 3, 口腔・栄養、一体的取組 (oral health, nutrition and combined efforts), Social Security Council Long-Term Care Benefit Costs Subcommittee (276th meeting), 20 November 2026, PDF p.20. https://www.mhlw.go.jp/content/12300000/001771222.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77201.html
 
 [^11]: Ministry of Health, Labour and Welfare. Material 3 (as above), PDF p.66. https://www.mhlw.go.jp/content/12300000/001771222.pdf
+
+[^12]: Ministry of Health, Labour and Welfare. Material 2, 科学的介護情報システム（LIFE） (LIFE), Social Security Council Long-Term Care Benefit Costs Subcommittee (277th meeting), 26 November 2026, PDF pp.25–26. https://www.mhlw.go.jp/content/12300000/001772934.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77543.html
+
+[^13]: Ministry of Health, Labour and Welfare. Material 2 (as above), PDF p.24. https://www.mhlw.go.jp/content/12300000/001772934.pdf
