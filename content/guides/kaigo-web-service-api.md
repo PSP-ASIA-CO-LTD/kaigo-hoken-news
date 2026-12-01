@@ -1,7 +1,7 @@
 ---
 title: "Kaigo WEB Service and its API: what vendors must build for 2027"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-27T07:00:00+07:00
+lastmod: 2026-11-29T07:00:00+07:00
 tags: ["japan", "long-term-care", "care-information-platform", "api", "care-plan", "software", "guide"]
 summary: "The Kaigo WEB Service is the website through which care offices reach Japan's care information platform, and from 13 January 2027 it also carries care plans. This guide covers who runs it, the dated timeline, what API version 1.0 requires (standard 5.0, certificates, tokens, permissions), the vendor tests, costs, and the open questions."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 6
 countries: ["Japan"]
 ---
 
-*Last updated: 27 Nov 2026*
+*Last updated: 29 Nov 2026*
 
 Japan is building a national care information platform ({{< ja "介護情報基盤" "kaigo jōhō kiban" "care information platform" >}}). Care offices reach it through a website called the Kaigo WEB Service ({{< ja "介護保険資格確認等WEBサービス" "kaigo hoken shikaku kakunin tō webu sābisu" "care-insurance eligibility check web service" >}}). From **13 January 2027**, with use scheduled from 08:00, the Care Plan Data Exchange becomes one of the service's functions.[^23] On 31 August 2026, MHLW announced version 1.0 of an API through which care software can talk to the service directly.[^1][^2]
 
@@ -74,10 +74,12 @@ The care-plan exchange function does not have to wait for the municipality. It c
 | 31 Aug 2026 | API specification version 1.0 published on WAM NET, with care-plan standard 5.0 as an annex[^2][^9] |
 | 1 Sep 2026 | MHLW asks vendors to cut import errors; announces an "enhanced vendor test" for standard 4.1[^10] |
 | 30 Sep 2026 | Enhanced vendor test opens for applications[^11] |
+| 27 Nov 2026 | API specification version 1.01 published on WAM NET, with care-plan standard 5.01 as an annex[^26][^27] |
 | 1 Jan 2027 | Conformance date for municipalities' long-term care insurance systems[^5] |
-| 13 Jan 2027 | Care-plan sending on the Kaigo WEB Service starts. Use is scheduled from 08:00. The old exchange and the web service cannot exchange with each other[^23] |
+| 13 Jan 2027 | Care-plan sending on the Kaigo WEB Service starts, with use scheduled from 08:00. The old exchange and the web service cannot exchange with each other[^23] |
+| Early Feb 2027 | Details of the API vendor test due on the Kokuho Chūōkai website[^26] |
 | Around Mar 2027 | The old Care Plan Data Exchange is due to close. Login, history and downloads then stop[^23] |
-| Late Mar 2027 | Planned release of the care-plan standard in the new environment[^2] |
+| Late Mar 2027 | Planned release of care-plan standard 5.01 with the API built in[^26]. The 31 August notice had put the care-plan standard in the new environment at late March 2027[^2] |
 | From Apr 2027 | Care-plan exchange by API from care software (software changes needed)[^5] |
 | Apr–Sep 2027 | Viewing of LIFE information planned (first half of fiscal 2027)[^5] |
 | 1 Apr 2028 | Target date for all municipalities to be using the platform[^3] |
@@ -208,8 +210,10 @@ These points the sources we opened still leave unanswered:
 - **The browser CSV route for 4.1** is allowed "for a certain period", but no end date is given.[^4]
 - **The existing V4 test** is open "until MHLW issues the next version". It is not stated whether issuing standard 5.0 in August 2026 closes it.[^14][^12]
 - **Add-on rules after the move.** Vol.1552 (25 November 2026) still says how the add-on treats the old exchange and the web service will be announced later.[^23] The July move flyer had already said guidance would follow.[^8] This matters because care-management fee type II and the wage add-on depend on using the exchange.
-- **Release date:** late March 2027 or April 2027, as the two notices differ.[^2][^5]
+- **Release date:** the 27 November notice for version 1.01 says late March 2027 for standard 5.01 with the API built in.[^26] The 31 August notice says late March 2027.[^2] MHLW's September slide said April 2027.[^5]
 - **Cloud software and certificates.** The specification allows calls from "a client application or a web application". It puts certificate storage on the care software.[^4] It does not spell out how a cloud vendor should hold many offices' certificates.
+
+> **Update, 29 Nov 2026:** On 27 November 2026 MHLW announced version 1.01 of the API specification, drawn up by the {{< ja "国保中央会" "kokuho chūō-kai" "National Health Insurance Central Association" >}} and posted on WAM NET. Care-plan standard 5.01, with the API built in, is due for release around late March 2027. Details of the API vendor test are due on the Kokuho Chūōkai website around early February 2027. MHLW asks vendors to plan their software changes against version 1.01.[^26] The errata table lists 62 corrections. Among them: every care-plan API path changes from `https://app.ltcip.jp/web-car/carePlan/202607/…` to `https://app.ltcip.jp/api-car/carePlan/202611/…`, and the interface version from 202607 to 202611 (item 11). Date-time values in responses drop from 14 digits to 12, for example `202601011200` (item 15). Service-type codes become half-width characters rather than half-width digits (item 13). A usage slip ({{< ja "利用票" "riyōhyō" "service usage slip" >}}) covering several target months is now split into one API send per month, where 5.0 allowed one combined send (item 60).[^27] Care plans move onto the web service on 13 January 2027, with use scheduled from 08:00.[^23]
 
 {{< analysis title="Tako-San's take" >}}
 Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange moves to a website". Standard 5.0 is JSON over a REST API with certificate-based login, so the old export-a-CSV approach becomes the transitional route, not the main one. Every incumbent has to build the same login, token handling, permission mapping and version handling. That narrows the head start that years of V4 test passes gave them. Two parts of 5.0 point further ahead. Registering confirmed plans, and the planned Mynaportal consent, would make the platform the place where plans and consent records live. Software that does this well could change how care managers collect signatures. The risks are timing and detail. The API test is not yet announced, the release date differs between notices, and municipalities join one by one until 2028. A sensible order for a new product: build to 5.0 and the API from day one, keep 4.1 CSV export for partners, and design certificate storage for a multi-office cloud before writing the rest.
@@ -217,6 +221,7 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 
 ## Changelog
 
+- 29 Nov 2026: API specification 1.01 and care-plan standard 5.01 (27 November): API release around late March 2027, vendor-test details around early February 2027; errata (new api-car/202611 paths, 12-digit timestamps, one send per month for usage slips); timeline now shows 13 January 2027 for the care-plan move
 - 27 Nov 2026: Vol.1552 sets care-plan sending for 13 January 2027 from 08:00, and the old exchange to close around March 2027 (the two systems cannot exchange). Portal update of 24 November (as of 19 November): 5 municipalities usable, including Hamanaka Town; 1,507 with start dates; scheduling 81; undecided 148. This supersedes the 17 November update (as of 12 November): 4 cities, 1,509 with dates, scheduling 83, undecided 145.
 - 14 Nov 2026: portal update of 10 November (status as of 5 November): still 4 cities live; 1,523 with dates (87%); scheduling 73; undecided 141; eleven Hokkaido municipalities due to start on 13 November moved to scheduling
 - 5 Nov 2026: Kyōtango City live from 29 October (4 cities); portal history of 4 November (status as of 29 October, plus later municipality-level moves): 1,542–1,552 with dates; scheduling 48–57; undecided 137–138
@@ -279,3 +284,7 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 [^24]: National Health Insurance Central Association. "Update history of municipalities' status (市町村(保険者)の対応状況の更新履歴について)." Kaigo Kiban Portal PDF, update dated 17 November 2026 (status as of 12 November 2026). https://www.kaigo-kiban-portal.jp/assets/pdf/taioujyoukyou_rireki.pdf Notice: https://www.kaigo-kiban-portal.jp/notice/detail/89
 
 [^25]: National Health Insurance Central Association. "Update history of municipalities' status (市町村(保険者)の対応状況の更新履歴について)." Kaigo Kiban Portal PDF, update dated 24 November 2026 (status as of 19 November 2026), including the 17 November block. https://www.kaigo-kiban-portal.jp/assets/pdf/taioujyoukyou_rireki.pdf Notice: "Updating municipalities' status on 24 November (11/24「市町村(保険者)の対応状況」を更新いたします)," 24 November 2026. https://www.kaigo-kiban-portal.jp/notice/detail/89
+
+[^26]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly. "Publication of the API Standard Specification (Version 1.01) for Linking with the Kaigo WEB Service (「介護保険資格確認等WEBサービスとの連携におけるAPI標準仕様書（第1.01版）」の公開について)." Administrative notice, Care Insurance Latest Information Vol.1554, 27 November 2026, PDF p.2. https://www.mhlw.go.jp/content/001773784.pdf WAM NET page (posted 27 November 2026): https://www.wam.go.jp/gyoseiShiryou/detail?gno=23073&ct=020050030
+
+[^27]: National Health Insurance Central Association. "Errata for the API Specification, version 1.01 (介護保険資格確認等WEBサービスとの連携におけるAPI仕様書_正誤表_1.01版対応版)." WAM NET, 27 November 2026, items 11, 13 and 15 (p.4), item 60 (p.17); 62 items in total (p.18). https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1127111151484/20261127_001.pdf

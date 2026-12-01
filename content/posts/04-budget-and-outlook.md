@@ -1,7 +1,7 @@
 ---
 title: "The money, the workforce, and what 2027 and 2040 look like"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-27T07:00:00+07:00
+lastmod: 2026-11-29T07:00:00+07:00
 tags: ["japan", "long-term-care", "budget", "workforce"]
 summary: "What Japan spends on long-term care, the fiscal 2026 wage package, the path to the 2027 fee revision, and the 2040 population squeeze."
 series: "Japan LTC Basics"
@@ -10,7 +10,7 @@ categories: ["Budget & Policy"]
 countries: ["Japan"]
 ---
 
-*Last updated: 27 Nov 2026*
+*Last updated: 29 Nov 2026*
 
 The care system is already one of the largest public programmes in Japan, and the official view is that it gets harder from here: more people over 85, fewer workers, and a fee schedule that cannot rise as fast as wages in other industries.
 
@@ -74,6 +74,8 @@ Home-visit care's base fee is a known sore point going into 2027. Industry cover
 
 > **Update, 26 Nov 2026:** Papers for the 139th {{< ja "介護保険部会" "kaigo hoken bukai" "Long-Term Care Insurance Subcommittee" >}} on 26 November 2026 set out a draft direction to look again at the standard stages of the {{< ja "第１号保険料" "dai-ichigō hokenryō" "Type 1 premium, for people aged 65 and over" >}}, including the higher-income multiplier. Band amounts and multipliers for the 10th plan period are to be set later, from the distribution of insured people.[^40] Where a household moves from everyone non-taxable to personally non-taxable (with a taxable household member) or to personally taxable, and the stage jump exceeds the rise in ability to pay, an insurer could, in principle, charge a premium that cuts the increase in the multiplier by half for one year. That reduction is planned from fiscal 2028 ({{< ja "令和10年度" "Reiwa 10-nendo" "fiscal 2028" >}}), to leave time for system changes.[^41] These are proposals, not decisions. No new rates are set.
 
+> **Update, 29 Nov 2026:** Papers for the 277th Long-Term Care Benefit Costs Subcommittee (26 November 2026) propose a new fee band for home help ({{< ja "訪問介護" "hōmon kaigo" "home-visit care" >}}) delivered to residents of the same or nearby buildings. The current {{< ja "同一建物減算" "dōitsu tatemono gensan" "same-building reduction" >}} would be abolished, and the unit price would taper as an office's monthly visit count (its size) rises, taking shorter travel times into account. Small offices would be protected. Where related offices in one corporate group together pass a set number of visits, that would be considered too, to stop "enclosure" of residents. For buildings beyond the same or adjacent site, the 20-resident threshold would be lowered, and all users on the same or adjacent site would fall into the new band. The tapered difference would sit outside the benefit cap, as the reduction does now. A new add-on is also floated for offices that take users with heavier care needs.[^42] Separately, MHLW told municipalities on 26 November that for fiscal 2027–2029 premiums from people aged 40–64 will cover 27% of benefit costs, and premiums from people 65 and over 23%.[^43] These fee items are proposals, not decisions.
+
 ## People: the constraint that drives the software agenda
 
 MHLW summed the care-worker numbers that prefectures built from the 9th municipal plans:[^6]
@@ -108,6 +110,7 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 
 ## Changelog
 
+- 29 Nov 2026: 277th-meeting proposal to replace the home-help same-building reduction with volume-tapered rates; Vol.1553 premium shares (27% / 23%) for fiscal 2027–2029
 - 27 Nov 2026: Fiscal System Council recommendation of 20 Nov 2026 (lower fees for care inside one housing block, actual use of the Care Plan Data Exchange as an add-on condition, a wider 20 percent user charge, a user charge on care management). 139th subcommittee draft to revisit Type 1 premium stages, and a one-year half-rise in the multiplier from fiscal 2028.
 - 11 Nov 2026: specified-area criteria, designation process and project-fund cap approach from the 138th Long-Term Care Insurance Subcommittee.
 - 8 Nov 2026: Added an update note on the 274th meeting proposals on specified-area services, the bundled home-help fee, safety, BCP and harassment.
@@ -203,3 +206,7 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 [^40]: Ministry of Health, Labour and Welfare. Material 1, 第１号保険料の在り方について（報告） (on the shape of the Type 1 premium), Social Security Council LTC Insurance Committee (139th meeting), 26 November 2026, PDF p.6. https://www.mhlw.go.jp/content/12300000/001772488.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77651.html
 
 [^41]: Ministry of Health, Labour and Welfare. Material 1 (as above), PDF p.7. The special reduction is planned from 令和10年度. https://www.mhlw.go.jp/content/12300000/001772488.pdf
+
+[^42]: Ministry of Health, Labour and Welfare. Material 3, 住まいの形態に合わせたサービス提供に係る報酬の在り方（訪問介護） (fees matched to housing type: home help), Social Security Council Long-Term Care Benefit Costs Subcommittee (277th meeting), 26 November 2026, PDF p.28. https://www.mhlw.go.jp/content/12300000/001773040.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77543.html
+
+[^43]: Ministry of Health, Labour and Welfare, Long-Term Care Insurance Planning Division. Care Insurance Latest Information Vol.1553, 第10期計画期間に向けた第１号保険料に関する検討について (on Type 1 premiums for the 10th plan period), administrative notice, 26 November 2026, PDF p.3. https://www.mhlw.go.jp/content/001772546.pdf

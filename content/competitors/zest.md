@@ -1,7 +1,7 @@
 ---
 title: "ZEST (ZEST Inc.): competitor profile"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-27T07:00:00+07:00
+lastmod: 2026-11-29T07:00:00+07:00
 tags: ["japan", "competitors", "zest", "scheduling", "software"]
 summary: "ZEST, a visit-scheduling and route-optimisation cloud for home-visit nursing and care that sits beside billing software rather than replacing it: its usage-based pricing, its links to Kaipoke, CAREKARTE and others, its AI plans and its subsidy route."
 categories: ["Competitors"]
@@ -9,7 +9,7 @@ weight: 7
 countries: ["Japan"]
 ---
 
-*Last updated: 27 Nov 2026*
+*Last updated: 29 Nov 2026*
 
 ZEST ({{< ja "ゼスト" "zesuto" "ZEST" >}}) is a cloud service that builds and manages schedules and routes for home visits. It serves home-visit nursing, home-visit care, home-visit medical care, and residential homes.[^1] It is not a claims system. ZEST imports users from electronic medical records and care-billing software, and sends the schedules it builds back to them.[^1] It is run by ZEST Inc. ({{< ja "株式会社ゼスト" "kabushiki-gaisha zesuto" "ZEST Inc." >}}), based in Shinjuku, Tokyo.[^2]
 
@@ -48,6 +48,8 @@ ZEST charges by usage according to the size of the office, with no initial, base
 - **Smart Allocation engine rebuilt (November 2026).** On 10 November 2026 ZEST said it had rebuilt the optimisation engine behind Smart Allocation ({{< ja "スマート割当" "sumāto wariate" "Smart Allocation" >}}), its automatic visit-allocation feature, using AI coding agents, and that it took part in the early access programme for Google Cloud's AlphaEvolve.[^12] New conditions: visits that only a few qualified staff can take are secured first; main-carer priority ({{< ja "主担当優先" "shutantō yūsen" "main-carer priority" >}}); and, for home-visit nursing, same-nurse priority for users visited several times a day.[^12] ZEST says calculation is about 20 times faster than before, based on its own benchmark in a development environment. The new engine is in beta.[^12]
 - **Security.** ISO/IEC 27001:2022 certification, and compliance with the government guidelines for medical information systems.[^1]
 
+> **Update, 29 Nov 2026:** On 26 November 2026 ZEST launched a daily visit-schedule backup as a paid option: visit plans are saved automatically every day, so an office can still see them if it cannot reach ZEST. From January 2027 ZEST also plans to send every customer a free backup of visit schedules if it has to stop the service in an emergency, for example to fix a security flaw. ZEST ties the feature to the business-continuity plan (BCP) that offices must have to avoid the BCP-not-drawn-up fee reduction ({{< ja "業務継続計画未策定減算" "gyōmu keizoku keikaku misakutei gensan" "reduction for not having a business-continuity plan" >}}).[^13]
+
 ## Links to care software
 
 ZEST's site shows six linked systems as examples:[^1]
@@ -62,7 +64,7 @@ Three of these links are described in detail:
 
 - **Kaipoke.** ZEST announced a two-way link with Kaipoke on 7 April 2022, following a business partnership that began in January 2021. ZEST imports users, staff and provision tables from Kaipoke and writes its optimised schedules back to Kaipoke as planned visits.[^7]
 - **CAREKARTE.** Care Connect Japan's link page says users no longer need to be registered twice, and that schedules assigned in ZEST flow into CAREKARTE. The link covers home-visit nursing, home-visit care (including disability welfare), 24-hour visiting services and visiting rehabilitation.[^9]
-- **Care-wing.** On 18 November 2026 ZEST said meetings, training and other non-visit bookings made in ZEST also appear as [Care-wing]({{< relref "care-wing" >}}) work bookings, and that care instructions already written in Care-wing stay attached when ZEST reassigns the visit. This is ZEST's description of the link.[^13]
+- **Care-wing.** On 18 November 2026 ZEST said meetings, training and other non-visit bookings made in ZEST also appear as [Care-wing]({{< relref "care-wing" >}}) work bookings, and that care instructions already written in Care-wing stay attached when ZEST reassigns the visit. This is ZEST's description of the link.[^14]
 
 ZEST also announced a link with the shift-planning tool "Synchro Shift" in March 2026.[^10] The sources we opened do not say whether each link uses an API, file exchange or another method.
 
@@ -87,6 +89,7 @@ Tako-San's view: ZEST is the clearest sign that rostering and routing, the job t
 
 ## Changelog
 
+- 29 Nov 2026: daily visit-schedule backup (paid option) and free emergency backup from January 2027
 - 27 Nov 2026: ZEST's 18 Nov 2026 claim that meetings and training now sync into Care-wing, and that care instructions stay attached if the visit is reassigned.
 - 11 Nov 2026: Smart Allocation engine rebuild (beta), new allocation conditions, ZEST-reported ~20x speed-up.
 - 9 Oct 2026: linked the listed systems to our Kaipoke, Wiseman, Care-wing and CAREKARTE profiles
@@ -120,4 +123,6 @@ Tako-San's view: ZEST is the clearest sign that rostering and routing, the job t
 
 [^12]: ZEST Inc. "ZEST rebuilds its core automatic schedule-allocation engine (株式会社ゼスト、中核技術の予定自動割り当てエンジンを刷新し、現場のこだわりと従来比約20倍の計算速度を両立)." Press release, PR TIMES, 10 November 2026. https://prtimes.jp/main/html/rd/p/000000085.000056654.html
 
-[^13]: ZEST Inc. "ZEST strengthens its link with Care-wing (ZEST×Care-wing連携を強化。よりシームレスな連携で現場の業務効率化を実現、在宅医療・介護業界の人手不足解消へ)." Press release, 18 November 2026. https://zest.jp/corporate/news/20261118
+[^13]: ZEST, Inc. "ZEST launches a daily visit-schedule backup feature for business continuity (収益改善プラットフォーム「ZEST」、BCP対策を支援する「訪問予定デイリーバックアップ機能」を提供開始)." Press release, 26 November 2026. https://zest.jp/corporate/news/20261126
+
+[^14]: ZEST Inc. "ZEST strengthens its link with Care-wing (ZEST×Care-wing連携を強化。よりシームレスな連携で現場の業務効率化を実現、在宅医療・介護業界の人手不足解消へ)." Press release, 18 November 2026. https://zest.jp/corporate/news/20261118
