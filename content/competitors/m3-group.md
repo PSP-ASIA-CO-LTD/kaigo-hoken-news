@@ -1,7 +1,7 @@
 ---
 title: "The M3 group in care: Wiseman, Care-wing, Elan and the CUC companies"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-10-18T07:00:00+07:00
+lastmod: 2026-12-01T07:00:00+07:00
 tags: ["japan", "competitors", "m3", "wiseman", "care-wing", "elan", "m-and-a"]
 summary: "What M3 owns in Japan's care market and when it bought each company, the deal terms on public record (including what M3 has said about closing the Wiseman deal), M3's strategy in its own words, the group's scale on M3's numbers, where the group touches each care segment, and the open questions."
 categories: ["Competitors"]
@@ -9,7 +9,7 @@ weight: 11
 countries: ["Japan"]
 ---
 
-*Last updated: 18 Oct 2026*
+*Last updated: 1 Dec 2026*
 
 M3, Inc. ({{< ja "エムスリー株式会社" "emu surī kabushiki-gaisha" "M3, Inc." >}}, TSE Prime 2413) runs "m3.com", a website for medical professionals. M3 says more than 350,000 doctors in Japan, over 90% of the country's physicians, are registered.[^1] Since 2022 it has bought three companies that sell to care providers: **Logic** (Care-wing records software, 2022), **Elan** (the "CS set" of clothing and daily supplies for hospital patients and care residents, 2024) and **Wiseman** (care and medical software, 2026).[^2][^3][^1] M3's listed subsidiary **CUC** also runs home-visit nursing, hospices and housing for people who need care.[^4]
 
@@ -160,14 +160,40 @@ This table lists where an M3 group company sells to, or itself runs, each type o
 - **Elan.** M3 holds 55.0% and Elan stays listed.[^3][^4] M3 has not said whether that will change.
 - **Pricing changes.** Wiseman told customers that services, support and contract terms would not change significantly.[^12] Whether Wiseman's five-year licence model will move towards M3's SaaS-style products is not stated.
 
+## Share buyback and tender offer (20 November 2026)
+
+On 20 November 2026 the board of M3 resolved, under Article 459(1) of the Companies Act and M3's articles of incorporation, to acquire the company's own shares ({{< ja "自己株式の取得" "jiko kabushiki no shutoku" "acquisition of treasury shares" >}}) and to carry out that acquisition by a tender offer for those shares ({{< ja "自己株式の公開買付け" "jiko kabushiki no kōkai kaitsuke" "tender offer for the company's own shares" >}}).[^17] The same meeting enlarged the buyback framework announced on 1 May 2026. M3 states the purpose as further shareholder returns and higher capital efficiency, while keeping its policy of retaining earnings to reinvest in the business.[^17] The funds for the tender offer are to come entirely from cash on hand. Every share bought in the tender offer is to be cancelled ({{< ja "消却" "shōkyaku" "cancellation" >}}) after the offer ends. M3 will disclose the number of shares cancelled, and the date, when they are decided.[^17]
+
+The tender-offer terms the board set are these:[^17]
+
+- **Price.** ¥1,619 per common share. The notice calls this a 7% discount, rounded to the nearest yen, to the closing price of ¥1,740.5 on the Tokyo Stock Exchange Prime Market on 19 November 2026. A 10% discount to the simple average of closing prices over the month to 19 November was ¥1,665. Because ¥1,665 was higher than the 7% discount to the 19 November close, the price used is ¥1,619.
+- **Number.** 30,883,161 shares, which the notice gives as 4.64%. That is ¥50 billion divided by ¥1,619, minus one trading unit of 100 shares. The subtraction is there so that, if tenders run over the planned number and pro-rata allocation ({{< ja "あん分比例" "anbun hirei" "pro-rata allocation" >}}) produces a slightly higher count, the outlay still stays inside the ¥50 billion set aside within the enlarged framework. The 4.64% uses shares outstanding excluding treasury stock at 30 September 2026 (679,128,200 issued shares minus 13,671,139 treasury shares, equalling 665,457,061).
+- **Tenders within or over that number.** If the total tendered is 30,883,161 shares or fewer, M3 buys all of them. If it is more, M3 does not buy the whole of the excess, and what it buys is settled by pro-rata. Shares below one trading unit are included.
+- **Cash.** ¥50,052,037,659 in all. Of that, ¥49,999,837,659 is the price of all 30,883,161 shares, and the rest is the estimated fee and other costs. Consolidated cash and cash equivalents were about ¥146.4 billion at 30 September 2026.
+- **Dates.** Public notice of the start of the offer, and filing of the tender-offer registration statement, on 24 November 2026. The notice is an electronic public notice, with a note in the Nikkei. The offer period runs from 24 November 2026 to 21 December 2026 (20 business days). Settlement starts on 15 January 2027. The tender-offer agent is Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.
+- **Sony Group.** Sony Group Corporation ({{< ja "ソニーグループ株式会社" "sonī gurūpu kabushiki-gaisha" "Sony Group Corporation" >}}) held 230,457,800 shares, 34.63% on the same 30 September base, and the notice calls it the largest shareholder. On 20 November 2026 M3 received a written statement that, if the offer is made on these terms, Sony Group intends to tender 30,883,161 shares. The same-day notice that enlarges the buyback framework describes this as an agreement, reached with Sony Group on 20 November, to acquire shares Sony Group owns by a tender offer.[^17] The tender-offer notice says Sony Group remains the largest shareholder afterwards, and that the offer does not change its status as a major shareholder or as any other associated company. Sony Group also told M3 that it has no concrete plan, at present, for further sales of the shares the offer does not take, including shares left over by pro-rata settlement. Sony Group will judge any later sale in light of its own corporate value.
+
+The same board resolution changed the 1 May 2026 framework. The period stays 2 May 2026 to 30 April 2027. Both the tender-offer notice and the framework-change notice print this table:[^17]
+
+| Item | 1 May 2026 framework | As changed on 20 November 2026 |
+|---|---|---|
+| Shares | Up to 20,000,000 common shares (3.00% of shares outstanding excluding treasury stock at 31 March 2026; the notices use 667,425,163 shares for that percentage) | Up to 33,663,761 common shares (5.06% of shares outstanding excluding treasury stock at 30 September 2026, given as 665,457,061) |
+| Amount | Up to ¥20 billion | Up to ¥55 billion |
+| Method | Market purchase on the Tokyo Stock Exchange under a discretionary trading contract | That market purchase, or a tender offer |
+
+Under the May resolution M3 had already bought 2,780,500 shares from 25 August 2026 to 30 October 2026, for ¥4,999,905,550. The notices say the new ¥55 billion ceiling is that amount plus ¥50 billion for this tender offer. Buying all 30,883,161 shares would cost ¥54,999,743,209, which they describe as almost equal to the ¥55 billion ceiling. As of 20 November 2026, M3 does not plan to raise the ceiling again for further purchases, and the market purchases it has been making since 25 August 2026 are therefore expected to end.[^17]
+
+The amended resolution is stated as up to 33,663,761 common shares and up to ¥55,000,000,000, from 2 May 2026 to 30 April 2027. Issued shares on 20 November 2026 were 679,128,200. A reference line in the tender-offer notice, separate from the 30 September base used for the percentages above, gives the position on 20 November 2026 as 664,652,561 shares outstanding excluding treasury stock and 14,475,639 treasury shares.[^17]
+
 {{< analysis title="Tako-San's take" >}}
 Tako-San's view: M3 is assembling an unusual mix: a care-software base (Wiseman, Care-wing), a supplies business inside hospitals and facilities (Elan), care and nursing operations of its own (CUC), and a direct channel to most of Japan's doctors through m3.com and Digikar. The care software is small next to the group: on M3's own numbers, Wiseman's sales are a few per cent of M3's revenue. But M3's stated aim is a medical–care link, not care software for its own sake.
 
-For a newcomer such as PSP, the overlap is widest in facilities, where M3 claims Wiseman's strongest shares, and in home-visit care, where Care-wing sells. Day services show the thinnest M3 presence in the sources we opened: no share claim and no group product beyond Wiseman's. The medical–care link is where M3 would be hardest to match, because no newcomer has a physician network. A newcomer can partner on that link but cannot copy it. Everything M3 says about synergies, the 30% target and AI savings is a plan or a model. I would treat it as intent until M3 reports results that include Wiseman.
+For a newcomer such as PSP, the overlap is widest in facilities, where M3 claims Wiseman's strongest shares, and in home-visit care, where Care-wing sells. Day services show the thinnest M3 presence in the sources we opened: no share claim and no group product beyond Wiseman's. The medical–care link is where M3 would be hardest to match, because no newcomer has a physician network. A newcomer can partner on that link but cannot copy it. Everything M3 says about synergies, the 30% target and AI savings is a plan or a model. I would treat it as intent until M3 reports results that include Wiseman. The 20 November buyback is a return of cash. Sony Group stays the largest shareholder, the shares the offer buys are to be cancelled, and the notices do not change what M3 owns in care.
 {{< /analysis >}}
 
 ## Changelog
 
+- 1 Dec 2026: 20 November 2026 treasury-share buyback and tender offer (¥1,619; 30,883,161 shares; framework raised to 33,663,761 shares and ¥55 billion; settlement from 15 January 2027).
 - 18 Oct 2026: added 15 Oct 2026 MR-kun unauthorized-access notice.
 - 9 Oct 2026: first published
 
@@ -206,3 +232,5 @@ For a newcomer such as PSP, the overlap is widest in facilities, where M3 claims
 [^15]: Logic Inc. "Care-wing: Home-Visit Care Software (訪問介護ソフトならケアウイング)." Home page, and "Linked Software (連携ソフト一覧)" https://care-wing.jp/linkage/. Accessed 9 October 2026. https://care-wing.jp/
 
 [^16]: M3, Inc. 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ (apology and notice regarding a personal-data leak due to unauthorized access), 15 October 2026. https://assets.ctfassets.net/1pwj74siywcy/4YBQ3JACTocGVgQmIVkSHe/c7865f094fe436292d7c81e1116a9c7f/20261015_Public_J.pdf  News page: https://corporate.m3.com/news/
+
+[^17]: M3, Inc. "Notice Concerning the Acquisition of Treasury Shares and a Tender Offer for Treasury Shares (自己株式の取得及び自己株式の公開買付けに関するお知らせ)." 20 November 2026. https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/4y7ejiMtgklal1yV2UWRGR/fb34ebf27d4935c49fb925117eb1852d/20261120_Public_J_2.pdf And "Notice Concerning a Partial Change to Matters Relating to the Acquisition of Treasury Shares (Enlargement of the Acquisition Framework) (自己株式取得に係る事項の一部変更（取得枠の拡大）に関するお知らせ)." 20 November 2026. https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/6iuD5XV6N9Eg2YwqVsxrGI/80789c4839b24ea6803c464de1a0c07a/20261120_Public_J_1.pdf IR list: https://corporate.m3.com/ir/release/

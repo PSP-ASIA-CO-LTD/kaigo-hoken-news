@@ -1,7 +1,7 @@
 ---
 title: "Kanamic (Kanamic Network Co., Ltd.): competitor profile"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-14T07:00:00+07:00
+lastmod: 2026-12-01T07:00:00+07:00
 tags: ["japan", "competitors", "kanamic", "software"]
 summary: "Kanamic's cloud service: its pricing model, features, customers and published scale, its approval as an equivalent to the Care Plan Data Exchange, and how it handles LIFE and claims."
 categories: ["Competitors"]
@@ -9,7 +9,7 @@ weight: 3
 countries: ["Japan"]
 ---
 
-*Last updated: 14 Nov 2026*
+*Last updated: 1 Dec 2026*
 
 Kanamic ({{< ja "カナミック" "kanamikku" "Kanamic" >}}) is a cloud service for medical and care offices, run by Kanamic Network Co., Ltd. ({{< ja "株式会社カナミックネットワーク" "kabushiki-gaisha kanamikku nettowāku" "Kanamic Network Co., Ltd." >}}). The company was founded on 20 October 2000 and is listed on the Prime market of the Tokyo Stock Exchange (code 3939).[^1] Its pages describe the service as covering daily care records through to management reporting, with information sharing across organisations.[^2]
 
@@ -78,12 +78,19 @@ Kanamic describes the following claims workflow for facilities and serviced hous
 
 Since the fiscal 2024 revision, care-management fee type II requires use of the Care Plan Data Exchange or of a system that MHLW's review panel accepts as equivalent.[^5] On 8 April 2025, Kanamic announced that its cloud service had been accepted, describing itself as "the only private company" to be adopted.[^8] MHLW's page now lists **four** approved systems: Kanamic's and three others.[^5] The "only" claim is therefore out of date. Kokuho Chūōkai's V4 vendor-test list also shows the Kanamic cloud service as having completed all seven patterns, D1–D7.[^6]
 
+## ASPIC award (19 November 2026)
+
+On 19 November 2026 Kanamic said its Kanamic Cloud Service AISaaS ({{< ja "カナミッククラウドサービスAISaaS" "kanamikku kuraudo sābisu ēai sāsu" "Kanamic Cloud Service AISaaS" >}}) had won the Minister of Internal Affairs and Communications Prize ({{< ja "総務大臣賞" "sōmu daijin shō" "Minister of Internal Affairs and Communications Prize" >}}) at the 19th ASPIC AI and Cloud Award 2026.[^13] The award is run by the Japan Cloud Industry Association ({{< ja "一般社団法人日本クラウド産業協会" "ippan shadan hōjin nihon kuraudo sangyō kyōkai" "ASPIC, a general incorporated association" >}}), which uses the short name ASPIC. Kanamic calls the minister's prize the highest honour of the award, given to the one service judged best across all 14 categories. The prize was created in 2015. The ceremony was on 18 November 2026 at Keidanren Kaikan in Chiyoda, Tokyo. The service was entered in the AI industry-specific ASP/SaaS category, inside the AI cloud category. ASPIC has had the Ministry of Internal Affairs and Communications as a sponsor since the first award in 2007. This round had seven AI-cloud categories and seven cloud categories.[^13]
+
+Kanamic describes the winning service as the regional cloud it has offered since 2000, with an AI-agent set it calls AI100-Vision added on top. The release gives end-September 2026 use as about 62,000 offices and 400,000 users. Those are rounded figures in this release. The results deck cited above gives 62,684 offices and 406,879 user IDs for the same date.[^13][^11] The same release says that on 31 July 2026 the Kanamic Cloud Service received the first certification under ASPIC's scheme for disclosure of the safety and reliability of cloud services that use generative AI. The certification number is 生成AI 0001-2607, and the named service is the Kanamic Cloud Service.[^13]
+
 {{< analysis title="Tako-San's take" >}}
-Tako-San's view: Kanamic sells the network as much as the record. Its pitch is information sharing across a whole district, and it counts "regions" as well as offices. The equivalence approval let care managers on Kanamic qualify for fee type II without using the national exchange directly. That advantage looks smaller now that three other systems are approved and the national exchange is becoming free inside the Kaigo WEB Service from 2027. Of the sources I read for these five vendors, the Singapore project is the clearest sign of export ambitions in Asia.
+Tako-San's view: Kanamic sells the network as much as the record. Its pitch is information sharing across a whole district, and it counts "regions" as well as offices. The equivalence approval let care managers on Kanamic qualify for fee type II without using the national exchange directly. That advantage looks smaller now that three other systems are approved and the national exchange is becoming free inside the Kaigo WEB Service from 2027. Of the sources I read for these five vendors, the Singapore project is the clearest sign of export ambitions in Asia. The November minister's prize is ASPIC's, for the AI layer on the same cloud service. It is an association prize. The office counts on this page stay the ones in the results deck.
 {{< /analysis >}}
 
 ## Changelog
 
+- 1 Dec 2026: ASPIC AI and Cloud Award 2026 Minister of Internal Affairs and Communications Prize for Kanamic Cloud Service AISaaS (announced 19 November 2026; ceremony 18 November 2026)
 - 14 Nov 2026: full-year results to September 2026 (published 13 November), September 2026 customer figures, dividend increase, AI Robo series and the Singapore MOU
 - 12 Oct 2026: added the AI care-record function from Buddycom and LINE WORKS Radjar speech (24 September 2026)
 - 9 Oct 2026: first published
@@ -115,3 +122,5 @@ Tako-San's view: Kanamic sells the network as much as the record. Its pitch is i
 [^11]: Kanamic Network Co., Ltd. "FY September 2026 (26th term) results and company briefing (2026年9月期（第26期）決算および会社説明資料)." 13 November 2026, p. 15 (user IDs and offices) and p. 28 (Singapore MOU). https://www2.jpx.co.jp/disc/39390/140120261113579427.pdf
 
 [^12]: Kanamic Network Co., Ltd. "Notice concerning dividends of surplus (dividend increase) (剰余金の配当（増配）に関するお知らせ)." 13 November 2026. https://www2.jpx.co.jp/disc/39390/140120261113579887.pdf
+
+[^13]: Kanamic Network Co., Ltd. "'Kanamic Cloud Service AISaaS' Wins the Minister of Internal Affairs and Communications Prize, the Highest Award of the ASPIC AI and Cloud Award 2026, across All 14 Categories (「カナミッククラウドサービスAISaaS」が全14部門の頂点に「ASPIC AI・クラウドアワード2026」最高位の「総務大臣賞」を受賞)." News release, 19 November 2026. https://www.kanamicnetwork.co.jp/topics/2026/press-release1119/
