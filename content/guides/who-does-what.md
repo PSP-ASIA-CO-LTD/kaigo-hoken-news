@@ -1,7 +1,7 @@
 ---
 title: "Who does what: the 13 roles around a home-care user, and the records each one creates"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-20T07:00:00+07:00
+lastmod: 2026-12-02T07:00:00+07:00
 tags: ["japan", "long-term-care", "roles", "care-manager", "home-visit-care", "guide"]
 summary: "The people and bodies involved in Japanese home care, from the user and family to the care manager, service coordinator, helpers, nurses, doctors, the municipality, the kokuho-ren and MHLW: their legal duties, and the records and data those duties create."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 4
 countries: ["Japan"]
 ---
 
-*Last updated: 20 Nov 2026*
+*Last updated: 2 Dec 2026*
 
 Japanese long-term care is a chain of people and bodies, each with duties set in law. A care-software product does not serve "a care office". It serves particular roles inside and around that office, and each role has a legal job to do and leaves records behind. This guide lists 13 roles around a user of home-based services. For each one it gives what the rules require and the records or data that requirement creates. The [monthly cycle guide]({{< relref "monthly-cycle-plan-to-payment" >}}) shows how these roles hand work to each other over a month.
 
@@ -56,12 +56,15 @@ Providers report business information (revenue, costs and other items set by min
 
 > **Update, 20 Nov 2026:** At the 276th meeting MHLW proposed, for FY2027, that every insurer, including those that have not delegated payment, send {{< ja "特定福祉用具販売" "tokutei fukushi yōgu hanbai" "specific welfare-equipment sales" >}} benefit records to the kokuho-ren, so the rental-or-sale choice system can be analysed nationwide, and that extra items be considered only after that analysis.[^20] A product whose average monthly rentals fall below 100 would keep its current price cap, with no further revision.[^21] Monitoring at least every six months would cover rental items outside the choice system, and, after a transition period, one welfare-equipment adviser would have a cap on users. The cap number was not set.[^22] For the {{< ja "ターミナルケアマネジメント加算" "tāminaru kea manejimento kasan" "terminal care-management add-on" >}}, MHLW proposed at least one home visit, plus sharing what was found and doing the needed coordination, in place of two visits timed to the day of death.[^23] These are proposals, not decisions.
 
+> **Update, 2 Dec 2026:** Vol.1555 (1 December 2026) publishes a provisional list of the {{< ja "貸与価格の上限" "taiyo kakaku no jōgen" "rental price cap" >}} and the {{< ja "全国平均貸与価格" "zenkoku heikin taiyo kakaku" "national average rental price" >}} for {{< ja "福祉用具" "fukushi yōgu" "welfare equipment" >}}, for rentals from April 2027. The list follows the subcommittee's current plan. A formal version is due around December 2026, after that discussion.[^24] Where a product already has a cap and its {{< ja "月平均請求件数" "tsuki heikin seikyū kensū" "average monthly number of claims" >}} from April to June 2026 was under 100, the cap stays at the amount from the previous revision, the one applied in April 2024. The national average is recalculated from those three months. A product with no claims in that period keeps the previous average as well.[^24] MHLW's welfare-equipment page, updated the same day, carries the spreadsheet. The notice also links the Techno-Aid Association page.[^24]
+
 {{< analysis title="Tako-San's take" >}}
 Tako-San's view: read down the right-hand column and the software brief writes itself. The care manager and service coordinator produce plans that must stay consistent with each other. The helper produces one record per visit that becomes the claim, so it has to be quick to enter on a phone by a workforce whose average age is over 54. Foreign workers now need the same app in their own language, plus an emergency channel. The family has no legal record of its own, but it is in the assessment and the meetings. A product that gives the family a read-only view is useful, though not required. The kokuho-ren and the municipality are not customers, but their formats and deadlines decide whether the office gets paid. In my view the two roles that decide whether a new product wins are the service coordinator, who carries the rostering and the plan, and the helper, who has to put up with the app every day.
 {{< /analysis >}}
 
 ## Changelog
 
+- 2 Dec 2026: Vol.1555 provisional April 2027 welfare-equipment rental caps and national averages. Products already capped, with under 100 claims a month in April–June 2026, keep the April 2024 cap. Products with no claims in that period also keep the previous average. A formal list is due around December 2026.
 - 20 Nov 2026: added 276th-meeting proposals on welfare-equipment sales records, price caps under 100 rentals a month, six-month monitoring, an adviser caseload cap, and the terminal care-management visit rule.
 - 5 Nov 2026: added Vol.1549 (welfare-equipment comms-function rules from 1 February 2027).
 - 24 Oct 2026: added Vol.1548 (national accident-reporting system, around April 2027) and Vol.1547 (welfare-equipment sales and housing-renovation payment records to the kokuho-ren / national database, planned from April 2028).
@@ -118,3 +121,5 @@ Tako-San's view: read down the right-hand column and the software brief writes i
 [^22]: Ministry of Health, Labour and Welfare. Material 1 (as above), PDF p.37. https://www.mhlw.go.jp/content/12300000/001771221.pdf
 
 [^23]: Ministry of Health, Labour and Welfare. Material 2, 医療・介護連携、人生の最終段階の医療・介護 (medical-care coordination and end-of-life care), 276th meeting, 20 November 2026, PDF p.58. https://www.mhlw.go.jp/content/12300000/001771220.pdf
+
+[^24]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly, Elderly Support Division. Care Insurance Latest Information Vol.1555, 令和９年４月貸与分から適用予定の福祉用具の貸与価格の上限及び全国平均貸与価格の公表について（暫定版） (provisional publication of welfare-equipment rental price caps and national average rental prices due to apply from April 2027 rentals), administrative notice, 1 December 2026, PDF p.2 (provisional list; formal version around December 2026) and PDF p.3 (products under 100 average monthly claims, and products with zero claims). https://www.mhlw.go.jp/content/001775189.pdf Listing: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html Spreadsheet, linked from the welfare-equipment page updated 1 December 2026 (section ３): https://www.mhlw.go.jp/content/12300000/001775213.xlsx Page: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html Techno-Aid link in the notice: http://www.techno-aids.or.jp/tekisei/index.shtml

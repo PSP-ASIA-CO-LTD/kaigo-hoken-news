@@ -1,7 +1,7 @@
 ---
 title: "Kaigo WEB Service and its API: what vendors must build for 2027"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-29T07:00:00+07:00
+lastmod: 2026-12-02T07:00:00+07:00
 tags: ["japan", "long-term-care", "care-information-platform", "api", "care-plan", "software", "guide"]
 summary: "The Kaigo WEB Service is the website through which care offices reach Japan's care information platform, and from 13 January 2027 it also carries care plans. This guide covers who runs it, the dated timeline, what API version 1.0 requires (standard 5.0, certificates, tokens, permissions), the vendor tests, costs, and the open questions."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 6
 countries: ["Japan"]
 ---
 
-*Last updated: 29 Nov 2026*
+*Last updated: 2 Dec 2026*
 
 Japan is building a national care information platform ({{< ja "介護情報基盤" "kaigo jōhō kiban" "care information platform" >}}). Care offices reach it through a website called the Kaigo WEB Service ({{< ja "介護保険資格確認等WEBサービス" "kaigo hoken shikaku kakunin tō webu sābisu" "care-insurance eligibility check web service" >}}). From **13 January 2027**, with use scheduled from 08:00, the Care Plan Data Exchange becomes one of the service's functions.[^23] On 31 August 2026, MHLW announced version 1.0 of an API through which care software can talk to the service directly.[^1][^2]
 
@@ -56,6 +56,7 @@ What a given login can see depends on two settings. One is the service type the 
 - **Status at 5 Nov 2026** (portal update 10 November): still usable in the same 4 cities; start dates published for 1,523 municipalities (87%); 73 still scheduling; 141 undecided.[^21][^22] Eleven Hokkaido municipalities that had a published start date of 13 November 2026 moved back to scheduling: Nakafurano, Atsuma, Abira, Erimo, Shikaoi, Shintoku, Sarabetsu, Hamanaka, Shibecha, Betsukai and Nakashibetsu. Some other municipalities moved the other way, for example Abiko City (Chiba) now has 17 November 2027 and Izu City (Shizuoka) 21 January 2028.[^21]
 - **Status at 12 Nov 2026** (portal update 17 November): still usable in 4 cities; start dates published for **1,509** municipalities; **83** still scheduling; **145** undecided.[^24]
 - **Status at 19 Nov 2026** (portal update 24 November): usable in **5** municipalities. {{< ja "浜中町" "Hamanaka-chō" "Hamanaka Town, Hokkaido" >}} moved from a 20 November start date to usable. Start dates published for **1,507** municipalities, down from 1,509 in the 17 November update. **81** still scheduling; **148** undecided.[^25] These figures supersede the 12 November counts.
+- **Status at 26 Nov 2026** (portal update 1 December): usable in **11** municipalities. Six moved from a published start date to usable: {{< ja "安平町" "Abira-chō" "Abira Town, Hokkaido" >}}, {{< ja "萩市" "Hagi-shi" "Hagi City, Yamaguchi" >}}, {{< ja "佐々町" "Saza-chō" "Saza Town, Nagasaki" >}}, {{< ja "上天草市" "Kamiamakusa-shi" "Kamiamakusa City, Kumamoto" >}}, {{< ja "大津町" "Ōzu-machi" "Ōzu Town, Kumamoto" >}} and {{< ja "沖縄市" "Okinawa-shi" "Okinawa City" >}}. Start dates published for **1,488** municipalities, down from 1,507 in the 24 November update. **94** still scheduling; **148** undecided.[^28] These figures supersede the 19 November counts.
 - **Checking a municipality:** each municipality's start date can be checked on the Kaigo Kiban Portal.[^5]
 
 The care-plan exchange function does not have to wait for the municipality. It can be used even before a municipality starts using the platform.[^5]
@@ -202,7 +203,7 @@ The test manual named in the plan refers to the "Kaigo WEB Service, care-plan st
 
 The exact start date is now set. Care-plan sending on the Kaigo WEB Service starts on **13 January 2027**, with use scheduled from 08:00. The old exchange is due to close around March 2027. The two systems cannot exchange with each other.[^23] Office-side rules, including the screenshot to keep for the fiscal 2026 pay add-on, are in the [Care Plan Data Exchange guide]({{< relref "care-plan-data-exchange" >}}).
 
-**Municipal go-live at 19 November 2026** (portal update 24 November): usable in 5 municipalities, including Hamanaka Town; start dates published for 1,507; 81 still scheduling; 148 undecided.[^25] This supersedes the 17 November update (status as of 12 November): 4 cities usable, 1,509 with dates, 83 scheduling, 145 undecided.[^24]
+**Municipal go-live at 26 November 2026** (portal update 1 December): usable in 11 municipalities; start dates published for 1,488; 94 still scheduling; 148 undecided.[^28] This supersedes the 24 November update (status as of 19 November): 5 municipalities usable, including Hamanaka Town; 1,507 with dates; 81 scheduling; 148 undecided.[^25] The 17 November update (status as of 12 November) had 4 cities usable, 1,509 with dates, 83 scheduling and 145 undecided.[^24]
 
 These points the sources we opened still leave unanswered:
 
@@ -221,6 +222,7 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 
 ## Changelog
 
+- 2 Dec 2026: portal update of 1 December (status as of 26 November): 11 municipalities usable (Abira, Hagi, Saza, Kamiamakusa, Ōzu and Okinawa City newly usable); 1,488 with start dates; scheduling 94; undecided 148. This supersedes the 24 November update.
 - 29 Nov 2026: API specification 1.01 and care-plan standard 5.01 (27 November): API release around late March 2027, vendor-test details around early February 2027; errata (new api-car/202611 paths, 12-digit timestamps, one send per month for usage slips); timeline now shows 13 January 2027 for the care-plan move
 - 27 Nov 2026: Vol.1552 sets care-plan sending for 13 January 2027 from 08:00, and the old exchange to close around March 2027 (the two systems cannot exchange). Portal update of 24 November (as of 19 November): 5 municipalities usable, including Hamanaka Town; 1,507 with start dates; scheduling 81; undecided 148. This supersedes the 17 November update (as of 12 November): 4 cities, 1,509 with dates, scheduling 83, undecided 145.
 - 14 Nov 2026: portal update of 10 November (status as of 5 November): still 4 cities live; 1,523 with dates (87%); scheduling 73; undecided 141; eleven Hokkaido municipalities due to start on 13 November moved to scheduling
@@ -288,3 +290,5 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 [^26]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly. "Publication of the API Standard Specification (Version 1.01) for Linking with the Kaigo WEB Service (「介護保険資格確認等WEBサービスとの連携におけるAPI標準仕様書（第1.01版）」の公開について)." Administrative notice, Care Insurance Latest Information Vol.1554, 27 November 2026, PDF p.2. https://www.mhlw.go.jp/content/001773784.pdf WAM NET page (posted 27 November 2026): https://www.wam.go.jp/gyoseiShiryou/detail?gno=23073&ct=020050030
 
 [^27]: National Health Insurance Central Association. "Errata for the API Specification, version 1.01 (介護保険資格確認等WEBサービスとの連携におけるAPI仕様書_正誤表_1.01版対応版)." WAM NET, 27 November 2026, items 11, 13 and 15 (p.4), item 60 (p.17); 62 items in total (p.18). https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1127111151484/20261127_001.pdf
+
+[^28]: National Health Insurance Central Association. "Update history of municipalities' status (市町村(保険者)の対応状況の更新履歴について)." Kaigo Kiban Portal PDF, update dated 1 December 2026 (status as of 26 November 2026). https://www.kaigo-kiban-portal.jp/assets/pdf/taioujyoukyou_rireki.pdf Notice: "Updating municipalities' status on 1 December (12/1「市町村(保険者)の対応状況」を更新いたします)," published 30 November 2026. https://www.kaigo-kiban-portal.jp/notice/detail/89
