@@ -1,7 +1,7 @@
 ---
 title: "The money, the workforce, and what 2027 and 2040 look like"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-29T07:00:00+07:00
+lastmod: 2026-12-05T07:00:00+07:00
 tags: ["japan", "long-term-care", "budget", "workforce"]
 summary: "What Japan spends on long-term care, the fiscal 2026 wage package, the path to the 2027 fee revision, and the 2040 population squeeze."
 series: "Japan LTC Basics"
@@ -10,7 +10,7 @@ categories: ["Budget & Policy"]
 countries: ["Japan"]
 ---
 
-*Last updated: 29 Nov 2026*
+*Last updated: 5 Dec 2026*
 
 The care system is already one of the largest public programmes in Japan, and the official view is that it gets harder from here: more people over 85, fewer workers, and a fee schedule that cannot rise as fast as wages in other industries.
 
@@ -76,6 +76,8 @@ Home-visit care's base fee is a known sore point going into 2027. Industry cover
 
 > **Update, 29 Nov 2026:** Papers for the 277th Long-Term Care Benefit Costs Subcommittee (26 November 2026) propose a new fee band for home help ({{< ja "訪問介護" "hōmon kaigo" "home-visit care" >}}) delivered to residents of the same or nearby buildings. The current {{< ja "同一建物減算" "dōitsu tatemono gensan" "same-building reduction" >}} would be abolished, and the unit price would taper as an office's monthly visit count (its size) rises, taking shorter travel times into account. Small offices would be protected. Where related offices in one corporate group together pass a set number of visits, that would be considered too, to stop "enclosure" of residents. For buildings beyond the same or adjacent site, the 20-resident threshold would be lowered, and all users on the same or adjacent site would fall into the new band. The tapered difference would sit outside the benefit cap, as the reduction does now. A new add-on is also floated for offices that take users with heavier care needs.[^42] Separately, MHLW told municipalities on 26 November that for fiscal 2027–2029 premiums from people aged 40–64 will cover 27% of benefit costs, and premiums from people 65 and over 23%.[^43] These fee items are proposals, not decisions.
 
+> **Update, 5 Dec 2026:** Papers for the 278th Long-Term Care Benefit Costs Subcommittee (3 December 2026) are discussion proposals, not decisions. For {{< ja "特定地域サービス" "tokutei chiiki sābisu" "specified-area services" >}}, a special nursing home's attached-office staffing exception would cover homes of up to 50 residents, not 30. A dietitian could be shared, if nutrition is managed on a plan, up to 50 residents, not 40. The care manager would be one full-time-equivalent rather than one full-time exclusive post, and could hold another post at another facility or office other than a care-management office, with a standard of 100 residents in total. The same care-manager change is proposed for geriatric health facilities, long-term care medical facilities and specified facilities. Nurses at a special nursing home would be one full-time-equivalent, and 1.8 rather than 2.0 for 31 to 50 residents. The grace before a staffing-shortage reduction would run to six months, from three, where Hello Work has no applicant for the post. The office would have to check user satisfaction and staff workload, hold the pay add-on, use monitoring equipment or other ICT, and hold a specified-area operating meeting. For home bathing, three care staff could visit with no nurse on site if a doctor confirms the user is stable, staff report vital signs, a nurse watches in real time by ICT and decides whether the bath can go ahead, and a nurse can reach the site if the condition changes. The office could still bill the normal units. The user or family must agree.[^44] Where a designated service and the matching specified-area service run in the same office, staff and equipment could be counted together, as they already can for a care service and its preventive twin.[^45] On prices, the papers propose reflecting price changes in the fiscal 2027 fees. The consumer price index excluding fresh food rose 6.9% from April 2024 to October 2026. Comparing the April–October average for 2024 with the same months of 2026, the rise is 5.0%. In the fiscal 2025 accounts, costs rose 1.8% on the year before (wages 1.0%, other costs 3.2%). The Cabinet Office's mid-year estimate of 30 July 2026 puts the fiscal 2026 consumer-price rise at about 2.2%, revised up from about 1.9% in the 23 January 2026 outlook, and about 2.1% for fiscal 2027.[^46] Average facility food cost in those accounts was ¥53,018 a month, above the current standard amount. A bill now in the Diet would cut the consumption-tax rate on food and drink from 8% to 1% for two years from April 2027. The food standard amount would be reviewed in light of that bill and of the effect on what users pay.[^47] Household utilities were ¥12,873 a month in the 2025 family-budget survey, ¥422 above the ¥12,451 figure for 2022 that the last revision used.[^48] For type I {{< ja "介護医療院" "kaigo iryōin" "long-term care medical facility" >}} multi-bed rooms of at least 8 m² per person, residents above a set income would pay a room charge, studied from the type II level of about ¥15,000 a month. Income stages 1 through 3-② would get the same supplementary benefit as type II. Geriatric health facilities would not be added.[^49] For short-stay medical care, an office that keeps the same user past 30 continuous days, without a discharge, could not keep billing, even on days the insurance benefit does not cover.[^50] Add-on notifications would drop unused basic-information fields (the examples given are the representative's address, and the manager's and the facility's contact details) with the fiscal 2027 revision. In fiscal 2027 the electronic application system would refill basic information already entered, and print the forms. An office that enters that basic information in the system would not also file the Excel sheet.[^51] The electronic eligibility check and the care-plan signature proposal are on the [Kaigo WEB Service]({{< relref "guides/kaigo-web-service-api" >}}) page. The pay-add-on screenshot rules of 4 December are on the [Care Plan Data Exchange]({{< relref "guides/care-plan-data-exchange" >}}) page.
+
 ## People: the constraint that drives the software agenda
 
 MHLW summed the care-worker numbers that prefectures built from the 9th municipal plans:[^6]
@@ -110,6 +112,7 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 
 ## Changelog
 
+- 5 Dec 2026: 278th-meeting proposals (3 December) on specified-area staffing numbers, joint counting of staff, price pass-through, food and accommodation standard amounts, a type I long-term-care-medical-facility room charge, a 30-day stop on short-stay medical billing, and simpler add-on notifications.
 - 29 Nov 2026: 277th-meeting proposal to replace the home-help same-building reduction with volume-tapered rates; Vol.1553 premium shares (27% / 23%) for fiscal 2027–2029
 - 27 Nov 2026: Fiscal System Council recommendation of 20 Nov 2026 (lower fees for care inside one housing block, actual use of the Care Plan Data Exchange as an add-on condition, a wider 20 percent user charge, a user charge on care management). 139th subcommittee draft to revisit Type 1 premium stages, and a one-year half-rise in the multiplier from fiscal 2028.
 - 11 Nov 2026: specified-area criteria, designation process and project-fund cap approach from the 138th Long-Term Care Insurance Subcommittee.
@@ -210,3 +213,19 @@ The wave of small-office bankruptcies (176 in 2025, 91 in home-visit care alone)
 [^42]: Ministry of Health, Labour and Welfare. Material 3, 住まいの形態に合わせたサービス提供に係る報酬の在り方（訪問介護） (fees matched to housing type: home help), Social Security Council Long-Term Care Benefit Costs Subcommittee (277th meeting), 26 November 2026, PDF p.28. https://www.mhlw.go.jp/content/12300000/001773040.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77543.html
 
 [^43]: Ministry of Health, Labour and Welfare, Long-Term Care Insurance Planning Division. Care Insurance Latest Information Vol.1553, 第10期計画期間に向けた第１号保険料に関する検討について (on Type 1 premiums for the 10th plan period), administrative notice, 26 November 2026, PDF p.3. https://www.mhlw.go.jp/content/001772546.pdf
+
+[^44]: Ministry of Health, Labour and Welfare. Material 2, 人口減少・サービス需要の変化に応じたサービス提供体制の構築（改正法に基づく新たなサービスの枠組み） (service provision under population decline: the new framework in the amended act), Social Security Council Long-Term Care Benefit Costs Subcommittee (278th meeting), 3 December 2026, PDF pp.29–31. Capacity 50, dietitian, care manager, nurses at 1.8, and the six-month grace are on pp.29–30. Home bathing without a nurse on site is on p.31. https://www.mhlw.go.jp/content/12300000/001775895.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77688.html
+
+[^45]: Ministry of Health, Labour and Welfare. Material 3, 人口減少・サービス需要の変化に応じたサービス提供体制の構築（特定地域居宅サービス等事業を踏まえた対応） (specified-area home services), 278th meeting, 3 December 2026, PDF p.14. https://www.mhlw.go.jp/content/12300000/001775896.pdf
+
+[^46]: Ministry of Health, Labour and Welfare. Material 4, その他（物価の上昇を踏まえた対応、多床室の室料負担、短期入所療養介護における長期利用者への対応、事務手続きの簡素化、受給資格等の確認方法の見直し） (other matters), 278th meeting, 3 December 2026, PDF p.24. https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^47]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.30. The surveyed food cost is 月額53,018円 for fiscal 2025 accounts. The tax bill would cut the rate on 飲食料品 from 8% to 1% for two years from April 2027 (令和９年４月). https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^48]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.31. The 2025 family-budget survey figure is 月額12,873円, against 12,451円 for 2022. https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^49]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.47. The type II reference is 月額1.5万円程度. Supplementary benefit covers 利用者負担第１段階から第３段階②. https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^50]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.52. https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^51]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.59. The unused fields named as examples are 代表者の住所 and 管理者・施設の連絡先. https://www.mhlw.go.jp/content/12300000/001775919.pdf

@@ -1,7 +1,7 @@
 ---
 title: "Care Plan Data Exchange: Japan's care-plan pipe and the 2027 move to the Kaigo WEB Service"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-27T07:00:00+07:00
+lastmod: 2026-12-05T07:00:00+07:00
 tags: ["japan", "long-term-care", "care-plan", "software", "guide"]
 summary: "How care plans move between care managers and service providers as data, the fees and add-ons tied to it, and the January 2027 move into the Kaigo WEB Service."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 2
 countries: ["Japan"]
 ---
 
-*Last updated: 27 Nov 2026*
+*Last updated: 5 Dec 2026*
 
 Every month, a care manager's office and the service providers it works with exchange care plans ({{< ja "ケアプラン" "kea puran" "care plan" >}}) and provision tables ({{< ja "サービス提供票" "sābisu teikyō-hyō" "service provision table" >}}). The Care Plan Data Exchange ({{< ja "ケアプランデータ連携システム" "kea puran dēta renkei shisutemu" "care plan data exchange system" >}}) lets them send these documents as data instead of on paper or by fax. The National Health Insurance Central Association ({{< ja "国保中央会" "kokuho chūō-kai" "Kokuho Chūōkai" >}}) runs it.[^1] This guide explains how it works, what money depends on it, and what changes when it moves into the Kaigo WEB Service in 2027.
 
@@ -109,7 +109,14 @@ Home-visit care is an example of what the upper tier is worth:[^13]
 
 MHLW's fiscal 2026 survey of care workers' pay, released on 16 November 2026, asked offices such as home nursing, home rehabilitation and care management why they had not applied for the fiscal 2025 wage and workplace subsidy. Among the top three answers, 20.2% said they had not joined the exchange, or did not know that a pledge to join was enough to apply (multiple answers).[^19] For fiscal 2027, MHLW proposed (a proposal, not a decision) to list the exchange among the tools that would earn a new reward for home, day and care-management offices, alongside care-record software, AI document tools and tablets for visiting staff. It also proposed to spread the exchange further and to study AI support for writing care plans.[^20]
 
-The 25 November 2026 migration notice tells offices to keep screenshots of send and receive history. That screenshot is what an office shows, if asked, for the fiscal 2026 special requirement of the pay add-on. How the add-on treats the old exchange and the web service is still to be announced.[^27]
+The 25 November 2026 migration notice tells offices to keep screenshots of send and receive history. That screenshot is what an office shows, if asked, for the fiscal 2026 special requirement of the pay add-on.[^27] On 4 December 2026, Q&A volume 2 (Care Insurance Latest Information Vol.1558) set the rules for the period after the move:[^30]
+
+- A screenshot of a send or a receive on the web service's care-plan function is acceptable evidence. Use of the old exchange, until it closes, also counts as use for the add-on.
+- One screenshot covers the whole fiscal 2026 special-requirement period. A monthly set is not required. If the office already has a screenshot from the old exchange, it does not also need one from the web service.
+- A send with no receive, or a receive with no send, is enough.
+- An office that pledged, when it applied, to join and use the old exchange is treated as having met the requirement from the application date if, by 31 March 2027, it uses the care-plan function on the web service and reports that use in the results report.
+- The four approved equivalent systems listed above still count after January 2027. Vol.1558 names the same four as of 4 December 2026. How they are treated after the fiscal 2027 fee revision is not decided. The move does not change the approval requirements.
+- Whether the special requirement runs through the March 2027 service month or the May 2027 service month will be announced separately.
 
 On 20 November 2026 the {{< ja "財政制度等審議会" "zaisei seido-tō shingikai" "Fiscal System Council" >}}, comparing the fiscal 2023 and fiscal 2025 surveys on the general condition of care businesses, found no statistically significant link between adopting care technology and either productivity (users per care worker) or wages. It said the fiscal 2027 revision should look again at making actual use of the exchange a condition of the add-on.[^28] This is a recommendation to the finance minister. The health ministry has not adopted it.
 
@@ -139,6 +146,7 @@ Tako-San's view: the exchange has turned from an optional fax replacement into a
 
 ## Changelog
 
+- 5 Dec 2026: Vol.1558 (4 December) Q&A on the fiscal 2026 pay-add-on special requirement after the January 2027 move. One send-or-receive screenshot covers the period; an old-system screenshot is enough on its own; use of the old exchange counts until it closes; a pledge still counts if the web-service function is used and reported by 31 March 2027; the same four equivalent systems still count, with post-revision treatment undecided; the end month (March or May 2027) is still to be announced.
 - 27 Nov 2026: care-plan sending confirmed for 13 January 2027 from 08:00; old exchange not interoperable and due to close around March 2027; screenshot rule for the fiscal 2026 pay-add-on special requirement; valid licences above 60 percent of care-database offices at end of October 2026; 7 December briefing; registration video that still says "planned for January 2027". Fiscal System Council recommendation to make actual use of the exchange an add-on condition. Fiscal 2026 care-data grant only when platform and exchange connection support are bought together (deadline 12 March 2027).
 - 17 Nov 2026: added the 16 Nov 2026 pay-survey finding on offices that had not joined the exchange, and the FY2027 proposal listing the exchange among tools for a new home and day services reward.
 - 8 Nov 2026: added the 2–6 Nov 2026 connection trouble and its reported fix.
@@ -208,3 +216,5 @@ Tako-San's view: the exchange has turned from an optional fax replacement into a
 [^28]: Ministry of Finance, Fiscal System Council. 令和９年度予算の編成等に関する建議 (Recommendations on the compilation of the FY2027 budget and related matters), 20 November 2026, p.40. Productivity is defined there as 介護職員１人当たり延べ利用者数 (users per care worker). The surveys are the FY2023 and FY2025 介護事業経営概況調査 (survey on the general condition of care businesses). https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/01.pdf Index page: https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/index.html
 
 [^29]: National Health Insurance Central Association. Kaigo Kiban Portal notice, 「令和8年度 介護関連データ利活用に係る基盤構築事業の助成金」の活用について (using the FY2026 subsidy for building infrastructure to use care-related data), 19 November 2026. https://www.kaigo-kiban-portal.jp/notice/detail/qneasut2kio2jwlvixjaby2a
+
+[^30]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly, Elderly Health Division. Care Insurance Latest Information Vol.1558, 「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について (Q&A on the care-worker pay improvement add-on, volume 2), administrative notice, 4 December 2026. New and updated items are 問２－５－５, 問８－５ to 問８－10, and updates to 問１－７, 問２－５－３, 問７－６ and 問８－２ (cover note). 問８－１ names the four equivalent systems as of 4 December 2026. 問８－２ (pledge, then use on the web service by 31 March 2027). 問８－５ (web-service screenshot; old-system use counts until it ends). 問８－６ (one screenshot; an old-system screenshot is enough). 問８－７ (March or May 2027 service month still to be announced). 問８－８ (send-only or receive-only). 問８－９ and 問８－10 (equivalent systems still count; treatment after the fiscal 2027 revision is undecided). https://www.mhlw.go.jp/content/001776729.pdf Listing: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html

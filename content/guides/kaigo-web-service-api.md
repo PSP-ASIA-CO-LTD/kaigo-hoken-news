@@ -1,7 +1,7 @@
 ---
 title: "Kaigo WEB Service and its API: what vendors must build for 2027"
 date: 2026-10-09T00:00:00+07:00
-lastmod: 2026-11-29T07:00:00+07:00
+lastmod: 2026-12-05T07:00:00+07:00
 tags: ["japan", "long-term-care", "care-information-platform", "api", "care-plan", "software", "guide"]
 summary: "The Kaigo WEB Service is the website through which care offices reach Japan's care information platform, and from 13 January 2027 it also carries care plans. This guide covers who runs it, the dated timeline, what API version 1.0 requires (standard 5.0, certificates, tokens, permissions), the vendor tests, costs, and the open questions."
 categories: ["Guides"]
@@ -9,7 +9,7 @@ weight: 6
 countries: ["Japan"]
 ---
 
-*Last updated: 29 Nov 2026*
+*Last updated: 5 Dec 2026*
 
 Japan is building a national care information platform ({{< ja "介護情報基盤" "kaigo jōhō kiban" "care information platform" >}}). Care offices reach it through a website called the Kaigo WEB Service ({{< ja "介護保険資格確認等WEBサービス" "kaigo hoken shikaku kakunin tō webu sābisu" "care-insurance eligibility check web service" >}}). From **13 January 2027**, with use scheduled from 08:00, the Care Plan Data Exchange becomes one of the service's functions.[^23] On 31 August 2026, MHLW announced version 1.0 of an API through which care software can talk to the service directly.[^1][^2]
 
@@ -80,6 +80,7 @@ The care-plan exchange function does not have to wait for the municipality. It c
 | Early Feb 2027 | Details of the API vendor test due on the Kokuho Chūōkai website[^26] |
 | Around Mar 2027 | The old Care Plan Data Exchange is due to close. Login, history and downloads then stop[^23] |
 | Late Mar 2027 | Planned release of care-plan standard 5.01 with the API built in[^26]. The 31 August notice had put the care-plan standard in the new environment at late March 2027[^2] |
+| 1 Apr 2027 | The amended law lets an office confirm eligibility by reading a My Number card ({{< ja "電子資格確認" "denshi shikaku kakunin" "electronic eligibility check" >}}), instead of only by the paper insurance card. Papers for the 278th subcommittee (3 December 2026) propose matching the operating standards to that, and a ministerial ordinance is planned to do the same for the co-payment-ratio certificate and the burden-limit certificate[^28] |
 | From Apr 2027 | Care-plan exchange by API from care software (software changes needed)[^5] |
 | Apr–Sep 2027 | Viewing of LIFE information planned (first half of fiscal 2027)[^5] |
 | 1 Apr 2028 | Target date for all municipalities to be using the platform[^3] |
@@ -200,7 +201,7 @@ The test manual named in the plan refers to the "Kaigo WEB Service, care-plan st
 
 ## Open questions
 
-The exact start date is now set. Care-plan sending on the Kaigo WEB Service starts on **13 January 2027**, with use scheduled from 08:00. The old exchange is due to close around March 2027. The two systems cannot exchange with each other.[^23] Office-side rules, including the screenshot to keep for the fiscal 2026 pay add-on, are in the [Care Plan Data Exchange guide]({{< relref "care-plan-data-exchange" >}}).
+The exact start date is now set. Care-plan sending on the Kaigo WEB Service starts on **13 January 2027**, with use scheduled from 08:00. The old exchange is due to close around March 2027. The two systems cannot exchange with each other.[^23] Vol.1558 (4 December 2026) sets how the fiscal 2026 pay add-on treats the two systems, including the one-screenshot rule. Those rules are in the [Care Plan Data Exchange guide]({{< relref "care-plan-data-exchange" >}}).[^30]
 
 **Municipal go-live at 19 November 2026** (portal update 24 November): usable in 5 municipalities, including Hamanaka Town; start dates published for 1,507; 81 still scheduling; 148 undecided.[^25] This supersedes the 17 November update (status as of 12 November): 4 cities usable, 1,509 with dates, 83 scheduling, 145 undecided.[^24]
 
@@ -209,9 +210,10 @@ These points the sources we opened still leave unanswered:
 - **API vendor test:** its start date, method and fee are not yet published.[^2]
 - **The browser CSV route for 4.1** is allowed "for a certain period", but no end date is given.[^4]
 - **The existing V4 test** is open "until MHLW issues the next version". It is not stated whether issuing standard 5.0 in August 2026 closes it.[^14][^12]
-- **Add-on rules after the move.** Vol.1552 (25 November 2026) still says how the add-on treats the old exchange and the web service will be announced later.[^23] The July move flyer had already said guidance would follow.[^8] This matters because care-management fee type II and the wage add-on depend on using the exchange.
 - **Release date:** the 27 November notice for version 1.01 says late March 2027 for standard 5.01 with the API built in.[^26] The 31 August notice says late March 2027.[^2] MHLW's September slide said April 2027.[^5]
 - **Cloud software and certificates.** The specification allows calls from "a client application or a web application". It puts certificate storage on the care software.[^4] It does not spell out how a cloud vendor should hold many offices' certificates.
+
+> **Update, 5 Dec 2026:** An act amending the Social Welfare Act and other acts already provides that, from 1 April 2027, an office may confirm a user's eligibility by {{< ja "電子資格確認" "denshi shikaku kakunin" "electronic eligibility check" >}}: reading the user's My Number card and reading the qualification data stored on the care information platform. Papers for the 278th Long-Term Care Benefit Costs Subcommittee (3 December 2026) propose rewriting the operating standards that still require the paper insurance card, so the card check is enough. A ministerial ordinance is planned to allow the same check for the co-payment-ratio certificate ({{< ja "負担割合証" "futan wariai-shō" "co-payment-ratio certificate" >}}) and the burden-limit certificate ({{< ja "負担限度額認定証" "futan gendo-gaku nintei-shō" "burden-limit certificate" >}}).[^28] The same papers propose stating that a user's signature is not required on a care plan or similar document, if the user's intent, or the fact that they confirmed, can be shown.[^29] The operating-standard and signature points are proposals. The 1 April 2027 start of the electronic check is already in the act.
 
 > **Update, 29 Nov 2026:** On 27 November 2026 MHLW announced version 1.01 of the API specification, drawn up by the {{< ja "国保中央会" "kokuho chūō-kai" "National Health Insurance Central Association" >}} and posted on WAM NET. Care-plan standard 5.01, with the API built in, is due for release around late March 2027. Details of the API vendor test are due on the Kokuho Chūōkai website around early February 2027. MHLW asks vendors to plan their software changes against version 1.01.[^26] The errata table lists 62 corrections. Among them: every care-plan API path changes from `https://app.ltcip.jp/web-car/carePlan/202607/…` to `https://app.ltcip.jp/api-car/carePlan/202611/…`, and the interface version from 202607 to 202611 (item 11). Date-time values in responses drop from 14 digits to 12, for example `202601011200` (item 15). Service-type codes become half-width characters rather than half-width digits (item 13). A usage slip ({{< ja "利用票" "riyōhyō" "service usage slip" >}}) covering several target months is now split into one API send per month, where 5.0 allowed one combined send (item 60).[^27] Care plans move onto the web service on 13 January 2027, with use scheduled from 08:00.[^23]
 
@@ -221,6 +223,7 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 
 ## Changelog
 
+- 5 Dec 2026: 278th subcommittee (3 December) proposes operating standards that accept an electronic eligibility check from 1 April 2027, in line with the amended act, and a planned ordinance for the co-payment-ratio and burden-limit certificates. Same papers: a user's signature on a care plan is not required if intent or confirmation can be shown. Vol.1558 (4 December) answers the pay-add-on question left open on 25 November; the rules are on the Care Plan Data Exchange page.
 - 29 Nov 2026: API specification 1.01 and care-plan standard 5.01 (27 November): API release around late March 2027, vendor-test details around early February 2027; errata (new api-car/202611 paths, 12-digit timestamps, one send per month for usage slips); timeline now shows 13 January 2027 for the care-plan move
 - 27 Nov 2026: Vol.1552 sets care-plan sending for 13 January 2027 from 08:00, and the old exchange to close around March 2027 (the two systems cannot exchange). Portal update of 24 November (as of 19 November): 5 municipalities usable, including Hamanaka Town; 1,507 with start dates; scheduling 81; undecided 148. This supersedes the 17 November update (as of 12 November): 4 cities, 1,509 with dates, scheduling 83, undecided 145.
 - 14 Nov 2026: portal update of 10 November (status as of 5 November): still 4 cities live; 1,523 with dates (87%); scheduling 73; undecided 141; eleven Hokkaido municipalities due to start on 13 November moved to scheduling
@@ -288,3 +291,9 @@ Tako-San's view: for a vendor, the 2027 change is bigger than "the exchange move
 [^26]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly. "Publication of the API Standard Specification (Version 1.01) for Linking with the Kaigo WEB Service (「介護保険資格確認等WEBサービスとの連携におけるAPI標準仕様書（第1.01版）」の公開について)." Administrative notice, Care Insurance Latest Information Vol.1554, 27 November 2026, PDF p.2. https://www.mhlw.go.jp/content/001773784.pdf WAM NET page (posted 27 November 2026): https://www.wam.go.jp/gyoseiShiryou/detail?gno=23073&ct=020050030
 
 [^27]: National Health Insurance Central Association. "Errata for the API Specification, version 1.01 (介護保険資格確認等WEBサービスとの連携におけるAPI仕様書_正誤表_1.01版対応版)." WAM NET, 27 November 2026, items 11, 13 and 15 (p.4), item 60 (p.17); 62 items in total (p.18). https://www.wam.go.jp/gyoseiShiryou-files/documents/2026/1127111151484/20261127_001.pdf
+
+[^28]: Ministry of Health, Labour and Welfare. Material 4, その他（物価の上昇を踏まえた対応、多床室の室料負担、短期入所療養介護における長期利用者への対応、事務手続きの簡素化、受給資格等の確認方法の見直し） (other matters, including how eligibility is confirmed), Social Security Council Long-Term Care Benefit Costs Subcommittee (278th meeting), 3 December 2026, PDF p.66. The act is 社会福祉法等の一部を改正する法律. Electronic eligibility check is defined there as reading a My Number card to reach qualification data on the care information platform. The co-payment-ratio certificate and the burden-limit certificate are a planned ministerial-ordinance change. https://www.mhlw.go.jp/content/12300000/001775919.pdf Meeting materials page: https://www.mhlw.go.jp/stf/newpage_77688.html
+
+[^29]: Ministry of Health, Labour and Welfare. Material 4 (as above), PDF p.63. https://www.mhlw.go.jp/content/12300000/001775919.pdf
+
+[^30]: Ministry of Health, Labour and Welfare, Health and Welfare Bureau for the Elderly, Elderly Health Division. Care Insurance Latest Information Vol.1558, 「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について (Q&A on the care-worker pay improvement add-on, volume 2), administrative notice, 4 December 2026. https://www.mhlw.go.jp/content/001776729.pdf Listing: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/index_00010.html
